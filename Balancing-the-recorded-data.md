@@ -4,3 +4,18 @@ Data balancing is important because when we train the model we will need to have
 
 ## get_indexes
 Given a list and a key, finds all the indexes of the key in the list
+
+## process_counters
+params:
+```python
+counters # a list with counters for amount of key presses
+train_data # the npy representation of train data
+```
+finds the shortest amount of presses
+
+## balance_data
+params:
+```python
+file_path # the path at which the file will be saved
+train_data # the data that will be balanced
+```
