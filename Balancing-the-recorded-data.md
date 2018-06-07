@@ -19,3 +19,25 @@ params:
 file_path # the path at which the file will be saved
 train_data # the data that will be balanced
 ```
+Uses the counters to make all the counters equall (e.g A:100, W:300, D: 320 will become A:100, W:100, D:100)
+
+## print_screen
+params:
+```python
+screen # the screen that should be visualised
+```
+
+A debug function that shows the screen
+
+## concat_data
+params:
+```python
+file_path # The path of the first file 
+second_file_path # The path of the second file that will 
+                 #be concatenated, this path will be used for the save file too
+## remove_empty
+params:
+```python
+train_data # the trained data that will be processed
+```
+This will remove all entries from a npy array that have no action determined (e.g no key was pressed when recording)
