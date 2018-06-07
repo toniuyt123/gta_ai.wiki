@@ -16,3 +16,23 @@ for i, dc in enumerate(output_dict['detection_classes']):
     .
 ```
 and the function returns the list
+
+
+# drive3 from ai.py
+drive3 uses the above function to get all the cars bboxes to determine whether 
+
+they are too close and a call to the model should be made.
+here is a code peak:
+```python
+    car_bboxes = cd.get_object(screen)
+    collision_warning = False
+    for car_bbox in car_bboxes: #we iterate over all the cars
+        #and determine whether the width of the bbox is bigger 
+        #then 35% of the total screen 
+        if length_of_bounding_box(car_bbox, WIDTH) >= (WIDTH * 0.35):
+            #then we check if the mid point is in the center
+            #of the screen
+            mid_point_x = mid_point(car_bbox)[0]
+            if mid_point_x > 0.33 and mid_point_x < 0.66:
+```
+ 
